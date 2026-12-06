@@ -1,2 +1,2 @@
 # Bot_DS
-Bot simples para recepção dos clientes de forma automatizada
+Bot simples para recepção dos clientes de forma automatizada.
