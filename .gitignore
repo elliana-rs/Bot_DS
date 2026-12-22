@@ -1,8 +1,13 @@
 node_modules/
-dist/
-.env
 .next/
-public/
-package-lock.json
-package.json
-images/
+out/
+dist/
+coverage/
+
+# Local environment variables; keep only the example template in Git.
+.env*
+!.env.example
+
+# Design references are kept locally and are not part of the application.
+imagens/
+*.Zone.Identifier
